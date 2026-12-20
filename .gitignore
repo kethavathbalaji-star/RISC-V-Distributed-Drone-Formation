@@ -13,12 +13,26 @@ __pycache__/
 *.a
 *.exe
 
+# Standalone compiled controllers
+/controllers/formation_controller
+/controllers/p_controller
+/controllers/pd_controller
+/controllers/velocity_estimator
+
+# Backup files
+*.bak
+*.backup
+*~
+
 # IDE settings
 .vscode/
 
 # Temporary files
 *.tmp
 *.swp
+
+# Simulation logs
+*.log
 
 # Credentials
 .env
