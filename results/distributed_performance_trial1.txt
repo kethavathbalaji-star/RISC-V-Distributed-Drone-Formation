@@ -1,0 +1,20 @@
+========================================
+File: distributed_follower1_moving_trial1.txt
+========================================
+Selected samples: 193
+Mean error: 0.0526 m
+RMSE: 0.0577 m
+Maximum selected error: 0.1391 m
+Mean leader velocity: 0.4872 m/s
+Velocity estimation bias: 2.56%
+
+========================================
+File: distributed_follower2_moving_trial1.txt
+========================================
+Selected samples: 189
+Mean error: 0.0517 m
+RMSE: 0.0590 m
+Maximum selected error: 0.1759 m
+Mean leader velocity: 0.4898 m/s
+Velocity estimation bias: 2.03%
+

@@ -1,0 +1,31 @@
+# ROS 2 generated directories
+build/
+install/
+log/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Compiled files
+*.o
+*.so
+*.a
+*.exe
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# System files
+.DS_Store
+Thumbs.db

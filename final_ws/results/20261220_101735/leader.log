@@ -1,0 +1,36 @@
+[INFO] [1797761862.110220842] [formation_leader]: leader waiting for Gazebo feedback
+[INFO] [1797761862.227684589] [formation_leader]: leader started
+[INFO] [1797761863.127759907] [formation_leader]: leader | settle | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761864.115019215] [formation_leader]: leader | settle | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761865.113990272] [formation_leader]: leader | settle | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761866.113290126] [formation_leader]: leader | settle | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761867.113068518] [formation_leader]: leader | settle | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761868.111343516] [formation_leader]: leader | settle | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761869.111012462] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.482 m/s | command OK
+[INFO] [1797761870.120683340] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.495 m/s | command OK
+[INFO] [1797761871.111559335] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.501 m/s | command OK
+[INFO] [1797761872.114110658] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.504 m/s | command OK
+[INFO] [1797761873.119531549] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.492 m/s | command OK
+[INFO] [1797761874.116423927] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.017 m/s | command OK
+[INFO] [1797761875.127389962] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761876.114911428] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761877.118707118] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761878.114536259] [formation_leader]: leader | moving | error 0.0000 m | leader vx 0.000 m/s | command OK
+[INFO] [1797761879.111974377] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.494 m/s | command OK
+[INFO] [1797761880.113481337] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.497 m/s | command OK
+[INFO] [1797761881.111906747] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.506 m/s | command OK
+[INFO] [1797761882.116527798] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.496 m/s | command OK
+[INFO] [1797761883.114114328] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.497 m/s | command OK
+[INFO] [1797761884.124950035] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.017 m/s | command OK
+[INFO] [1797761885.114610912] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761886.113846902] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761887.116461394] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761888.114618468] [formation_leader]: leader | moving | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761889.120984797] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761890.111793616] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761891.128728878] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761892.112044613] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761893.112078205] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761894.114371477] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761895.111569807] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK
+[INFO] [1797761896.117165920] [formation_leader]: leader | hold | error 0.0000 m | leader vx -0.000 m/s | command OK

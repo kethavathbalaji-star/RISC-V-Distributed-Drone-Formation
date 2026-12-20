@@ -1,0 +1,30 @@
+
+Trial 1
+Samples: 193
+Mean Leader Vx: 0.4800 m/s
+F1 Mean Error: 0.0471 m
+F2 Mean Error: 0.0471 m
+F1 RMSE: 0.0510 m
+F2 RMSE: 0.0510 m
+F1 Maximum Error: 0.1210 m
+F2 Maximum Error: 0.1210 m
+
+Trial 2
+Samples: 195
+Mean Leader Vx: 0.4803 m/s
+F1 Mean Error: 0.0505 m
+F2 Mean Error: 0.0505 m
+F1 RMSE: 0.0554 m
+F2 RMSE: 0.0554 m
+F1 Maximum Error: 0.1476 m
+F2 Maximum Error: 0.1476 m
+
+Trial 3
+Samples: 193
+Mean Leader Vx: 0.4792 m/s
+F1 Mean Error: 0.0496 m
+F2 Mean Error: 0.0496 m
+F1 RMSE: 0.0529 m
+F2 RMSE: 0.0529 m
+F1 Maximum Error: 0.1217 m
+F2 Maximum Error: 0.1217 m

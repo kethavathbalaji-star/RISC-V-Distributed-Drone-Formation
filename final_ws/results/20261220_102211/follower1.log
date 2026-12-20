@@ -1,0 +1,37 @@
+[INFO] [1797762137.416297108] [formation_follower1]: follower1 waiting for Gazebo feedback
+[WARN] [1797762137.520066808] [formation_follower1]: Waiting for fresh pose / leader state; no command sent
+[INFO] [1797762139.017101029] [formation_follower1]: follower1 started
+[INFO] [1797762139.928229375] [formation_follower1]: follower1 | stationary | error 1.3637 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762140.917511188] [formation_follower1]: follower1 | stationary | error 0.6044 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762141.927087116] [formation_follower1]: follower1 | stationary | error 0.2680 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762142.928728117] [formation_follower1]: follower1 | stationary | error 0.1183 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762143.920186901] [formation_follower1]: follower1 | stationary | error 0.0529 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762144.918519675] [formation_follower1]: follower1 | stationary | error 0.0913 m | leader vx 0.287 m/s | command OK
+[INFO] [1797762145.923937999] [formation_follower1]: follower1 | moving | error 0.0649 m | leader vx 0.471 m/s | command OK
+[INFO] [1797762146.917767705] [formation_follower1]: follower1 | moving | error 0.0335 m | leader vx 0.407 m/s | command OK
+[INFO] [1797762147.919258588] [formation_follower1]: follower1 | stationary | error 0.0347 m | leader vx 0.294 m/s | command OK
+[INFO] [1797762148.927046957] [formation_follower1]: follower1 | stationary | error 0.0403 m | leader vx 0.161 m/s | command OK
+[INFO] [1797762149.921297809] [formation_follower1]: follower1 | stationary | error 0.0458 m | leader vx 0.005 m/s | command OK
+[INFO] [1797762150.920427298] [formation_follower1]: follower1 | stationary | error 0.0439 m | leader vx -0.148 m/s | command OK
+[INFO] [1797762151.922236976] [formation_follower1]: follower1 | stationary | error 0.0457 m | leader vx -0.287 m/s | command OK
+[INFO] [1797762152.917724644] [formation_follower1]: follower1 | moving | error 0.0468 m | leader vx -0.400 m/s | command OK
+[INFO] [1797762153.918722031] [formation_follower1]: follower1 | moving | error 0.0493 m | leader vx -0.489 m/s | command OK
+[INFO] [1797762154.918423198] [formation_follower1]: follower1 | moving | error 0.0465 m | leader vx -0.496 m/s | command OK
+[INFO] [1797762155.921726884] [formation_follower1]: follower1 | moving | error 0.0457 m | leader vx -0.474 m/s | command OK
+[INFO] [1797762156.920423901] [formation_follower1]: follower1 | moving | error 0.0459 m | leader vx -0.397 m/s | command OK
+[INFO] [1797762157.921842756] [formation_follower1]: follower1 | stationary | error 0.0461 m | leader vx -0.297 m/s | command OK
+[INFO] [1797762158.925826375] [formation_follower1]: follower1 | stationary | error 0.0456 m | leader vx -0.157 m/s | command OK
+[INFO] [1797762159.917734025] [formation_follower1]: follower1 | stationary | error 0.0461 m | leader vx -0.006 m/s | command OK
+[INFO] [1797762160.920755895] [formation_follower1]: follower1 | stationary | error 0.0459 m | leader vx 0.145 m/s | command OK
+[INFO] [1797762161.921643808] [formation_follower1]: follower1 | stationary | error 0.0467 m | leader vx 0.283 m/s | command OK
+[INFO] [1797762162.917205629] [formation_follower1]: follower1 | moving | error 0.0460 m | leader vx 0.400 m/s | command OK
+[INFO] [1797762163.922640089] [formation_follower1]: follower1 | moving | error 0.0465 m | leader vx 0.473 m/s | command OK
+[INFO] [1797762164.924271831] [formation_follower1]: follower1 | stationary | error 0.0709 m | leader vx 0.212 m/s | command OK
+[INFO] [1797762165.931002529] [formation_follower1]: follower1 | stationary | error 0.0537 m | leader vx 0.003 m/s | command OK
+[INFO] [1797762166.917083089] [formation_follower1]: follower1 | stationary | error 0.0240 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762167.918393847] [formation_follower1]: follower1 | stationary | error 0.0107 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762168.917712292] [formation_follower1]: follower1 | stationary | error 0.0047 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762169.921057270] [formation_follower1]: follower1 | stationary | error 0.0021 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762170.947249340] [formation_follower1]: follower1 | stationary | error 0.0009 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762171.919310505] [formation_follower1]: follower1 | stationary | error 0.0004 m | leader vx 0.000 m/s | command OK
+[INFO] [1797762172.738902337] [rclcpp]: signal_handler(SIGINT/SIGTERM)

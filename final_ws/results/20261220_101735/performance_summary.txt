@@ -1,0 +1,33 @@
+DISTRIBUTED FORMATION - GAZEBO KINEMATIC SIMULATION
+Leader measured X displacement: 0.000 m (target 10.000 m)
+Moving metrics: common leader elapsed window 7.5 to 25.0 s.
+Final metrics: common leader elapsed window 30.0 to end of run.
+Illustrative demo targets: moving RMSE <= 0.40 m; final mean <= 0.10 m;
+leader displacement within 0.25 m; at least 99% service acknowledgements.
+These are demonstration criteria, not flight safety requirements.
+
+Leader commands acknowledged: 99.7%
+Follower 1:
+  Moving samples: 175
+  Moving mean: 0.0441 m
+  Moving RMSE: 0.0586 m
+  Moving maximum: 0.1517 m
+  Final samples: 39
+  Final mean: 0.0017 m
+  Final maximum: 0.0055 m
+  Commands acknowledged: 99.7%
+  Demo target: PASS
+
+Follower 2:
+  Moving samples: 175
+  Moving mean: 0.0407 m
+  Moving RMSE: 0.0560 m
+  Moving maximum: 0.1318 m
+  Final samples: 39
+  Final mean: 0.0017 m
+  Final maximum: 0.0055 m
+  Commands acknowledged: 99.7%
+  Demo target: PASS
+
+Overall demo criteria: NOT MET
+Scope: position-level high-level simulation, not rotor/thrust control or RTL co-simulation.
